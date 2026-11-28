@@ -9,8 +9,6 @@ main:
   - title: "Publications"
     url: "/#-publications"
 
-  - title: "LLM & DS Projects"
-    url: "/projects/"
 
   - title: "Education"
     url: "/#-education"
@@ -24,8 +22,6 @@ main:
   - title: "Service & Teaching"
     url: "/#-service--teaching"
 
-  - title: "My Apps"
-    url: "/myapps/"
 
   - title: "Interests"
     url: "/#-interests"
