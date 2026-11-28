@@ -319,7 +319,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 </div>
 
 <div class="pub">
-  <div class="pub-fig"><img src="images/scot_paper.png" alt="SCOT"></div>
+  <div class="pub-fig"><img src="images/scot_v3.png" alt="SCOT"></div>
   <div class="pub-body">
     <a class="pub-title" href="https://arxiv.org/abs/2604.07383">SCOT: Soft Correspondence via Optimal Transport for Multi-Source Cross-City Transfer</a>
     <div class="pub-authors" title="Yuyao Wang, Min Yang, Meng Chen, Weiming Huang, Yilong Yin, Yongshun Gong"><b>Yuyao Wang</b>, Min Yang, Meng Chen, Weiming Huang, Yilong Yin, Yongshun Gong</div>
