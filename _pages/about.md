@@ -342,7 +342,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 
  
 <div class="pub">
-  <div class="pub-fig"><img src="images/gtrans_framework.png?v=2" alt="GTrans"></div>
+  <div class="pub-fig"><img src="images/gtrans_v2.png" alt="GTrans"></div>
   <div class="pub-body">
     <a class="pub-title" href="https://openreview.net/pdf?id=i3sWs5614Y">Transfer Learning on Edge Connecting Probability Estimation Under Graphon Model</a>
     <div class="pub-authors" title="Yuyao Wang, Yu-Hung Cheng, Debarghya Mukherjee, Huimin Cheng"><b>Yuyao Wang</b>, Yu-Hung Cheng, Debarghya Mukherjee, Huimin Cheng</div>
