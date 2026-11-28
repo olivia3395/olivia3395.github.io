@@ -376,7 +376,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 </div>
  
 <div class="pub">
-  <div class="pub-fig"><img src="images/netpaging_v1.png" alt="Net-Paging"></div>
+  <div class="pub-fig"><img src="images/netpaging_v2.png" alt="Net-Paging"></div>
   <div class="pub-body">
     <a class="pub-title" href="https://www.sciencedirect.com/science/article/pii/S305139012600005X">Network Perturbation Aggregation for Graphon Estimation</a>
     <div class="pub-authors" title="Da Wang, Jun S. Liu, Yongkai Chen, Yuyao Wang, Huimin Cheng">Da Wang, Jun S. Liu, Yongkai Chen, <b>Yuyao Wang</b>, Huimin Cheng</div>
