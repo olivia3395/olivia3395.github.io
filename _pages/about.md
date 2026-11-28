@@ -342,7 +342,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 
  
 <div class="pub">
-  <div class="pub-fig"><img src="images/gtrans_workflow.png" alt="GTrans"></div>
+  <div class="pub-fig"><img src="images/gtrans_kawaii.png" alt="GTrans"></div>
   <div class="pub-body">
     <a class="pub-title" href="https://openreview.net/pdf?id=i3sWs5614Y">Transfer Learning on Edge Connecting Probability Estimation Under Graphon Model</a>
     <div class="pub-authors" title="Yuyao Wang, Yu-Hung Cheng, Debarghya Mukherjee, Huimin Cheng"><b>Yuyao Wang</b>, Yu-Hung Cheng, Debarghya Mukherjee, Huimin Cheng</div>
@@ -352,7 +352,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 </div>
  
 <div class="pub">
-  <div class="pub-fig"><img src="images/phase_kawaii.png?v=2" alt="Phase Transition"></div>
+  <div class="pub-fig"><img src="images/phase_kawaii.png?v=3" alt="Phase Transition"></div>
   <div class="pub-body">
     <a class="pub-title" href="https://arxiv.org/abs/2507.00889">Phase Transition in Nonparametric Minimax Rates for Covariate Shifts on Approximate Manifolds</a>
     <div class="pub-authors" title="Yuyao Wang, Nabarun Deb, Debarghya Mukherjee"><b>Yuyao Wang</b>, Nabarun Deb, Debarghya Mukherjee</div>
