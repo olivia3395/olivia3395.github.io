@@ -331,7 +331,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 
 
 <div class="pub">
-  <div class="pub-fig"><img src="images/tess_framework.png?v=2" alt="TESS"></div>
+  <div class="pub-fig"><img src="images/tess_v2.png" alt="TESS"></div>
   <div class="pub-body">
     <a class="pub-title" href="https://arxiv.org/pdf/2603.12664">From Text to Forecasts: Bridging Modality Gap with Temporal Evolution Semantic Space</a>
     <div class="pub-authors" title="Lehui Li*, Yuyao Wang*, Jisheng Yan, Wei Zhang, Jinliang Deng, Haoliang Sun, Zhongyi Han, Yongshun Gong">Lehui Li*, <b>Yuyao Wang*</b>, Jisheng Yan, Wei Zhang, Jinliang Deng, Haoliang Sun, Zhongyi Han, Yongshun Gong</div>
