@@ -542,7 +542,7 @@ classes: wide
   </div>
   <div class="app-body">
     <p class="app-sub">An Impressionist Digital Museum</p>
-    <p class="app-title">Claude Monet Digital Museum<span class="app-icons"><img src="/images/decor/lotus.png" alt="" aria-hidden="true"><img src="/images/decor/sunrise.png" alt="" aria-hidden="true"><img src="/images/decor/sunrise.png" alt="" aria-hidden="true"><img src="/images/decor/paintbrush.png" alt="" aria-hidden="true"></span></p>
+    <p class="app-title">Claude Monet Digital Museum<span class="app-icons"><img src="/images/decor/lotus.png" alt="" aria-hidden="true"><img src="/images/decor/frog.png" alt="" aria-hidden="true"><img src="/images/decor/sunrise.png" alt="" aria-hidden="true"><img src="/images/decor/paintbrush.png" alt="" aria-hidden="true"></span></p>
     <p class="app-tagline">A soft garden of light, water, color, and remembered afternoons.</p>
     <p class="app-desc">An immersive digital museum celebrating Claude Monet and the luminous world of French Impressionism. Through a curated gallery, searchable masterpieces, fullscreen lightbox, thematic exhibitions, Giverny stories, technique notes, and a personal favorites collection, it turns the browser into a quiet museum of water lilies, shifting skies, Japanese bridges, and the tender art of simply looking.</p>
     <div class="app-actions">
