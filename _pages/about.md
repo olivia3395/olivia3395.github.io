@@ -319,7 +319,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 </div>
 
 <div class="pub">
-  <div class="pub-fig"><img src="images/scot_v9.png" alt="SCOT"></div>
+  <div class="pub-fig"><img src="images/scot_v10.png" alt="SCOT"></div>
   <div class="pub-body">
     <a class="pub-title" href="https://arxiv.org/abs/2604.07383">SCOT: Soft Correspondence via Optimal Transport for Multi-Source Cross-City Transfer</a>
     <div class="pub-authors" title="Yuyao Wang, Min Yang, Meng Chen, Weiming Huang, Yilong Yin, Yongshun Gong"><b>Yuyao Wang</b>, Min Yang, Meng Chen, Weiming Huang, Yilong Yin, Yongshun Gong</div>
@@ -342,7 +342,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 
  
 <div class="pub">
-  <div class="pub-fig"><img src="images/gtrans_v3b.png" alt="GTrans"></div>
+  <div class="pub-fig"><img src="images/gtrans_v4.png" alt="GTrans"></div>
   <div class="pub-body">
     <a class="pub-title" href="https://openreview.net/pdf?id=i3sWs5614Y">Transfer Learning on Edge Connecting Probability Estimation Under Graphon Model</a>
     <div class="pub-authors" title="Yuyao Wang, Yu-Hung Cheng, Debarghya Mukherjee, Huimin Cheng"><b>Yuyao Wang</b>, Yu-Hung Cheng, Debarghya Mukherjee, Huimin Cheng</div>
@@ -352,7 +352,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 </div>
  
 <div class="pub">
-  <div class="pub-fig"><img src="images/phase_v2.png" alt="Phase Transition"></div>
+  <div class="pub-fig"><img src="images/phase_v3.png" alt="Phase Transition"></div>
   <div class="pub-body">
     <a class="pub-title" href="https://arxiv.org/abs/2507.00889">Phase Transition in Nonparametric Minimax Rates for Covariate Shifts on Approximate Manifolds</a>
     <div class="pub-authors" title="Yuyao Wang, Nabarun Deb, Debarghya Mukherjee"><b>Yuyao Wang</b>, Nabarun Deb, Debarghya Mukherjee</div>
