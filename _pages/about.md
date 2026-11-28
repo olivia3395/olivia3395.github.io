@@ -352,7 +352,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 </div>
  
 <div class="pub">
-  <div class="pub-fig"><img src="images/phase_kawaii.png" alt="Phase Transition"></div>
+  <div class="pub-fig"><img src="images/phase_kawaii.png?v=2" alt="Phase Transition"></div>
   <div class="pub-body">
     <a class="pub-title" href="https://arxiv.org/abs/2507.00889">Phase Transition in Nonparametric Minimax Rates for Covariate Shifts on Approximate Manifolds</a>
     <div class="pub-authors" title="Yuyao Wang, Nabarun Deb, Debarghya Mukherjee"><b>Yuyao Wang</b>, Nabarun Deb, Debarghya Mukherjee</div>
