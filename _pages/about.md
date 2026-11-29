@@ -225,7 +225,7 @@ redirect_from:
 
 
 
-Howdy! I'm a final-year Statistics Ph.D. candidate at Boston University, advised by [Debarghya Mukherjee](https://debarghya-mukherjee.github.io/) and [Luis Carvalho](https://math.bu.edu/people/lecarval/). I build **transfer and representation learning methods for modern AI systems**, from multimodal foundation models to LLM agents, and I care about methods that come with both a guarantee and a benchmark win.
+Howdy!<img class="res-ico" src="/images/icons/howdy_hand.svg?v=1" alt="" style="margin:0 0.15em 0 0.2em"> I'm a final-year Statistics Ph.D. candidate at Boston University, advised by [Debarghya Mukherjee](https://debarghya-mukherjee.github.io/) and [Luis Carvalho](https://math.bu.edu/people/lecarval/). I build **transfer and representation learning methods for modern AI systems**, from multimodal foundation models to LLM agents, and I care about methods that come with both a guarantee and a benchmark win.
 
 The question I keep coming back to is **how to reuse what a model already knows when the world won't sit still**:
 - <img class="res-ico" src="/images/icons/res_foundation.svg?v=1" alt="">**Foundation models under shift.** Text-conditioned forecasting (TESS, ICML 2026 Oral) and context-aided LLM forecasting; adapting CLIP-style VLMs to noisy, partial and multi-label supervision and to test-time drift; and statistically grounded generative models.
