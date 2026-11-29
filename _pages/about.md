@@ -13,6 +13,7 @@ redirect_from:
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap');
 
+.res-ico { height: 1.45em; width: auto; vertical-align: -0.38em; margin: 0 0.25em 0 0; display: inline-block; }
 .sec-ico { height: 1.75em; width: auto; vertical-align: -0.5em; margin: -0.3em 0.3em -0.2em 0; display: inline-block; }
 .page__content h1[id^="-"] { margin-top: 1.25em; }
 
@@ -227,9 +228,9 @@ redirect_from:
 Howdy! I'm a final-year Statistics Ph.D. candidate at Boston University, advised by [Debarghya Mukherjee](https://debarghya-mukherjee.github.io/) and [Luis Carvalho](https://math.bu.edu/people/lecarval/). I build **transfer and representation learning methods for modern AI systems**, from multimodal foundation models to LLM agents, and I care about methods that come with both a guarantee and a benchmark win.
 
 The question I keep coming back to is **how to reuse what a model already knows when the world won't sit still**:
-- **Foundation models under shift.** Text-conditioned forecasting (TESS, ICML 2026 Oral) and context-aided LLM forecasting; adapting CLIP-style VLMs to noisy, partial and multi-label supervision and to test-time drift; and statistically grounded generative models.
-- **Transfer with guarantees.** Minimax rates and phase transitions for high-dimensional and manifold-structured transfer under distribution shift, plus safe-transfer criteria that tell you when borrowing from a source helps, and when it hurts.
-- **Alignment across heterogeneous structure.** Optimal transport, graph and multimodal methods that align networks, cities and modalities without one-to-one correspondence (GTrans, NeurIPS 2025; SCOT, NeurIPS 2026).
+- <img class="res-ico" src="/images/icons/res_foundation.svg?v=1" alt="">**Foundation models under shift.** Text-conditioned forecasting (TESS, ICML 2026 Oral) and context-aided LLM forecasting; adapting CLIP-style VLMs to noisy, partial and multi-label supervision and to test-time drift; and statistically grounded generative models.
+- <img class="res-ico" src="/images/icons/res_transfer.svg?v=1" alt="">**Transfer with guarantees.** Minimax rates and phase transitions for high-dimensional and manifold-structured transfer under distribution shift, plus safe-transfer criteria that tell you when borrowing from a source helps, and when it hurts.
+- <img class="res-ico" src="/images/icons/res_alignment.svg?v=1" alt="">**Alignment across heterogeneous structure.** Optimal transport, graph and multimodal methods that align networks, cities and modalities without one-to-one correspondence (GTrans, NeurIPS 2025; SCOT, NeurIPS 2026).
 
 I earned an M.A. in Statistics at Columbia and a B.S. in Mathematics at Shandong University (with joint training at AMSS, Chinese Academy of Sciences). I have been fortunate to collaborate with [Nabarun Deb](https://nabarund.github.io/), [Jun S. Liu](https://statistics.fas.harvard.edu/people/jun-s-liu), [Chengqi Zhang](https://www.polyu.edu.hk/dsai/people/academic-staff/zhang-chengqi/), [Haoliang Sun](https://haolsun.github.io/), [Jinliang Deng](https://scholar.google.com/citations?user=4lqwlQ0AAAAJ&hl=en) and [Yongshun Gong](https://faculty.sdu.edu.cn/gongyongshun/en/). Beyond papers, I also build [LLM and data-science side projects](/projects/).
 
