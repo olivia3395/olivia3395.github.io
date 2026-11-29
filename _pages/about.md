@@ -520,24 +520,6 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 -->
 
 
-<h1 id="-education"><img class="sec-ico" src="/images/icons/education.svg?v=2" alt="">Education</h1>
-
-<b class="inst">Boston University</b> &nbsp;·&nbsp; Ph.D. in Statistics &nbsp;·&nbsp; <i>2021.09 – present</i><br>
-<b class="inst">Columbia University</b> &nbsp;·&nbsp; M.A. in Statistics &nbsp;·&nbsp; <i>2019.09 – 2020.05</i><br>
-<b class="inst">Shandong University</b> &nbsp;·&nbsp; B.S. in Mathematics (Chinese Academy of Sciences &nbsp;·&nbsp; Jointly Supervised Talent Program) &nbsp;·&nbsp; <i>2015.09 – 2019.06</i>
-
-<!--
-- *2021.09 – Now*: Ph.D. in Statistics, Boston University
-
-- *2019.09 – 2020.05*: M.A. in Statistics (Data Science Track), Columbia University
-
-- *2018.05 – 2019.06*: B.S. in Mathematics, Chinese Academy of Sciences
-  (Jointly Supervised Talent Program)
-  
-- *2015.09 – 2019.06*: B.S. in Mathematics, Shandong University
--->
-
-
 <h1 id="-industry-experience"><img class="sec-ico" src="/images/icons/industry.svg?v=2" alt="">Industry Experience</h1>
 
 <div class="intern">
@@ -563,6 +545,24 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
     </ul>
   </div>
 </div>
+
+
+<h1 id="-education"><img class="sec-ico" src="/images/icons/education.svg?v=2" alt="">Education</h1>
+
+<b class="inst">Boston University</b> &nbsp;·&nbsp; Ph.D. in Statistics &nbsp;·&nbsp; <i>2021.09 – present</i><br>
+<b class="inst">Columbia University</b> &nbsp;·&nbsp; M.A. in Statistics &nbsp;·&nbsp; <i>2019.09 – 2020.05</i><br>
+<b class="inst">Shandong University</b> &nbsp;·&nbsp; B.S. in Mathematics (Chinese Academy of Sciences &nbsp;·&nbsp; Jointly Supervised Talent Program) &nbsp;·&nbsp; <i>2015.09 – 2019.06</i>
+
+<!--
+- *2021.09 – Now*: Ph.D. in Statistics, Boston University
+
+- *2019.09 – 2020.05*: M.A. in Statistics (Data Science Track), Columbia University
+
+- *2018.05 – 2019.06*: B.S. in Mathematics, Chinese Academy of Sciences
+  (Jointly Supervised Talent Program)
+  
+- *2015.09 – 2019.06*: B.S. in Mathematics, Shandong University
+-->
 
 
 <h1 id="-honors"><img class="sec-ico" src="/images/icons/honors.svg?v=2" alt="">Honors</h1>

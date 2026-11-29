@@ -10,11 +10,11 @@ main:
     url: "/#-publications"
 
 
-  - title: "Education"
-    url: "/#-education"
-
   - title: "Industry Experience"
     url: "/#-industry-experience"
+
+  - title: "Education"
+    url: "/#-education"
     
   - title: "Honors"
     url: "/#-honors"
