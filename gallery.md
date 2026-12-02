@@ -1781,7 +1781,7 @@ classes: wide
   </div>
 </div>
 
-<div class="album-card">
+<!-- <div class="album-card">
   <div class="album-head">
     <p class="album-title">🌿 Long Island Corners <span style="font-weight:600;color:#6b7280;">(Old Westbury Gardens · Montauk · Southampton)</span></p>
     <div class="album-badges">
@@ -1806,7 +1806,7 @@ classes: wide
     <div class="photo"><img src="/images/gallery/longisland_corners/lc11.jpg" alt="Long Island Corners 11"></div>
     <div class="photo"><img src="/images/gallery/longisland_corners/lc12.jpg" alt="Long Island Corners 12"></div>
   </div>
-</div>
+</div> -->
 
 
 <div class="album-card">
