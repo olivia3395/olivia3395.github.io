@@ -601,7 +601,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 <h1 id="-service--teaching"><img class="sec-ico" src="/images/icons/service.svg?v=2" alt="">Service &amp; Teaching</h1>
 
 <b class="inst">Reviewer (conferences)</b> &nbsp;·&nbsp; NeurIPS, ICML, ICLR, CVPR, AAAI, IJCAI, AISTATS, UAI, KDD, CIKM, ICME<br>
-<b class="inst">Reviewer (journals)</b> &nbsp;·&nbsp; TMLR, IEEE Transactions on Neural Networks and Learning Systems, IEEE Transactions on Knowledge and Data Engineering, IEEE Transactions on Big Data, Pattern Recognition, Neural Networks<br>
+<b class="inst">Reviewer (journals)</b> &nbsp;·&nbsp; TMLR, IEEE Transactions on Neural Networks and Learning Systems, IEEE Transactions on Knowledge and Data Engineering, IEEE Transactions on Big Data, Pattern Recognition, Neural Networks, Knowledge-Based Systems<br>
 <b class="inst">Instructor</b>, Boston University &nbsp;·&nbsp; Mathematical Statistics (MA 582), Elementary Statistics (MA 113)<br>
 <b class="inst">Teaching Fellow</b> &nbsp;·&nbsp; Generalized Linear Models (MA 575), Data Science in R (MA 415), Applied Statistics (MA 214)
 
