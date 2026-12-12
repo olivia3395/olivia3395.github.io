@@ -283,6 +283,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 
 <h1 id="-news"><img class="sec-ico" src="/images/icons/news.svg?v=2" alt="">News</h1>
 
+- *2026.12* — Two of my tasks in [Science's Last Exam](https://sciences-last-exam.org), a benchmark of frontier AI agents on research problems: one **accepted**, one selected as the benchmark's [**official worked example**](https://sciences-last-exam.org/submit?view=example).
 - *2026.09* — **SCOT** (first author) accepted at [NeurIPS 2026](https://neurips.cc/)!
 - *2026.05* — Joined **Amazon** as an Applied Scientist Intern (Traffic Engineering).
 - *2026.05* — **TESS** (co-first) got an **Oral** at [ICML 2026](https://icml.cc/), top 0.5% of submissions!
@@ -543,6 +544,25 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
       <li><b>Loss-cost modeling:</b> a gradient-boosted Tweedie model fuses LLM, satellite and geospatial features with empirical-Bayes smoothing, improving Gini over the production model.</li>
       <li><b>Production MLOps:</b> SHAP-based feature compression (about 10× fewer features, about 5× lower latency), scheduled retraining with drift monitoring, and model explanations for rate filings.</li>
     </ul>
+  </div>
+</div>
+
+
+<h1 id="-ai-benchmarks"><img class="sec-ico" src="/images/icons/benchmarks.svg?v=2" alt="">AI Benchmarks</h1>
+
+<div class="intern">
+  <img class="intern-logo" src="images/sle_logo.svg" alt="Science's Last Exam">
+  <div class="intern-body">
+    <div class="intern-head"><b>Task Designer</b> · <a href="https://sciences-last-exam.org">Science's Last Exam</a> <span class="intern-date">2026</span></div>
+    <p style="font-size:0.83rem;color:#7A7266;margin:0 0 0.35em;">A benchmark that evaluates frontier AI agents (GPT, Claude, Gemini, DeepSeek, Qwen and others) on open research problems across the sciences. The leading agent scores 42.6 out of 100 (November 2026).</p>
+    <a href="https://sciences-last-exam.org/submit?view=example" style="border-bottom:none;"><img src="images/sle_worked_example.png" alt="SLE submission page featuring my POT task as the official worked example" style="width:100%;border:1px solid #EFEBE3;border-radius:10px;margin:0.2em 0 0.15em;"></a>
+    <p style="font-size:0.75rem;color:#9A9184;margin:0 0 0.5em;text-align:center;">The SLE submission page, which features my task as the worked example for all contributors (<a href="https://sciences-last-exam.org/submit?view=example">live page&nbsp;↗</a>).</p>
+    <ul class="intern-list">
+      <li><b>Official worked example</b> (<a href="https://sciences-last-exam.org/submit?view=example">view on SLE&nbsp;↗</a>)<b>:</b> repair of entropic partial optimal transport in POT. The defect yields transport plans that are feasible yet suboptimal and pass all 471 unit tests; correctness is certified by an independent dual solver.</li>
+      <li><b>Accepted task:</b> SO(3) diffusion in FrameDiff for protein-backbone generation. The implementation is internally consistent but adopts the wrong diffusion-time convention; ground truth comes from Brownian motion simulated on SO(3). A harder variant with a held-out test is under review.</li>
+      <li><b>Methodology:</b> each task pairs an independent ground truth with affected and control checks, and its grader is validated against plausible but incorrect repairs, so that scores reflect scientific judgment rather than pattern matching.</li>
+    </ul>
+    <p style="font-size:0.8rem;color:#9A9184;margin:0.35em 0 0;">Also contributed tasks to Humanity's Last Exam, Personal Agents' Last Exam, ClawBench and AutoRLBench.</p>
   </div>
 </div>
 
