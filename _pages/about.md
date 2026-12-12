@@ -25,6 +25,7 @@ redirect_from:
 }
 .page__content p { margin: 0 0 0.7em; }
 .page__content li > em:first-child { font-variant-numeric: tabular-nums; }
+.page__content p, .page__content li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 @media (max-width: 600px) { .sle-row { flex-direction: column; } .sle-row > a { flex-basis: auto !important; } }
 
 
