@@ -283,7 +283,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 
 <h1 id="-news"><img class="sec-ico" src="/images/icons/news.svg?v=2" alt="">News</h1>
 
-- *2026.12* — My task was selected as the [**official worked example**](https://sciences-last-exam.org/submit?view=example) of [Science's Last Exam](https://sciences-last-exam.org), a benchmark of frontier AI agents.
+- *2026.11* — My task was selected as the [**official worked example**](https://sciences-last-exam.org/submit?view=example) of [Science's Last Exam](https://sciences-last-exam.org), a benchmark of frontier AI agents.
 - *2026.09* — **SCOT** (first author) accepted at [NeurIPS 2026](https://neurips.cc/)!
 - *2026.05* — Joined **Amazon** as an Applied Scientist Intern (Traffic Engineering).
 - *2026.05* — **TESS** (co-first) got an **Oral** at [ICML 2026](https://icml.cc/), top 0.5% of submissions!
