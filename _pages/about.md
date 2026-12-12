@@ -283,7 +283,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 
 <h1 id="-news"><img class="sec-ico" src="/images/icons/news.svg?v=2" alt="">News</h1>
 
-- *2026.12* — Two of my tasks in [Science's Last Exam](https://sciences-last-exam.org), a benchmark of frontier AI agents on research problems: one **accepted**, one selected as the benchmark's [**official worked example**](https://sciences-last-exam.org/submit?view=example).
+- *2026.12* — Two of my tasks were **accepted** to [Science's Last Exam](https://sciences-last-exam.org), a benchmark of frontier AI agents on research problems; one is featured as the benchmark's [**official worked example**](https://sciences-last-exam.org/submit?view=example).
 - *2026.09* — **SCOT** (first author) accepted at [NeurIPS 2026](https://neurips.cc/)!
 - *2026.05* — Joined **Amazon** as an Applied Scientist Intern (Traffic Engineering).
 - *2026.05* — **TESS** (co-first) got an **Oral** at [ICML 2026](https://icml.cc/), top 0.5% of submissions!
@@ -558,9 +558,9 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
     <a href="https://sciences-last-exam.org/submit?view=example" style="border-bottom:none;"><img src="images/sle_worked_example.png" alt="SLE submission page featuring my POT task as the official worked example" style="width:100%;border:1px solid #EFEBE3;border-radius:10px;margin:0.2em 0 0.15em;"></a>
     <p style="font-size:0.75rem;color:#9A9184;margin:0 0 0.5em;text-align:center;">The SLE submission page, which features my task as the worked example for all contributors (<a href="https://sciences-last-exam.org/submit?view=example">live page&nbsp;↗</a>).</p>
     <ul class="intern-list">
-      <li><b>Official worked example</b> (<a href="https://sciences-last-exam.org/submit?view=example">view on SLE&nbsp;↗</a>)<b>:</b> repair of entropic partial optimal transport in POT. The defect yields transport plans that are feasible yet suboptimal and pass all 471 unit tests; correctness is certified by an independent dual solver.</li>
-      <li><b>Accepted task:</b> SO(3) diffusion in FrameDiff for protein-backbone generation. The implementation is internally consistent but adopts the wrong diffusion-time convention; ground truth comes from Brownian motion simulated on SO(3). A harder variant with a held-out test is under review.</li>
-      <li><b>Methodology:</b> each task pairs an independent ground truth with affected and control checks, and its grader is validated against plausible but incorrect repairs, so that scores reflect scientific judgment rather than pattern matching.</li>
+      <li><b>Accepted · official worked example</b> (<a href="https://sciences-last-exam.org/submit?view=example">view on SLE&nbsp;↗</a>)<b>:</b> <i>entropic partial optimal transport in POT.</i> The agent must certify optimality, not just feasibility, of capacity-constrained transport plans: the defect preserves feasibility and all 471 unit tests, and is exposed only through duality, with an independent dual solver matching the reference to 5×10<sup>−9</sup>.</li>
+      <li><b>Accepted:</b> <i>score-based diffusion on SO(3) in FrameDiff.</i> The agent must detect an internally consistent but incorrect diffusion-time convention in the IGSO(3) density and score used for protein-backbone generation. Ground truth comes from Brownian motion simulated on the rotation group (Kolmogorov–Smirnov distance 0.002–0.006 for the correct model vs. 0.12–0.30 for the defect). A harder variant with a held-out test is under review.</li>
+      <li><b>Evaluation design:</b> an independent ground truth for every task, affected checks paired with unaffected controls, and graders stress-tested against plausible but incorrect repairs, which separates scientific reasoning from surface-level pattern matching.</li>
     </ul>
     <p style="font-size:0.8rem;color:#9A9184;margin:0.35em 0 0;">Also contributed tasks to Humanity's Last Exam, Personal Agents' Last Exam, ClawBench and AutoRLBench.</p>
   </div>
