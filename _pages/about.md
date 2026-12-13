@@ -288,7 +288,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 
 - *2026.11* — My task was selected as the [**official worked example**](https://sciences-last-exam.org/submit?view=example) of [Science's Last Exam](https://sciences-last-exam.org), a benchmark of frontier AI agents.
 - *2026.09* — **SCOT** (first author) accepted at [NeurIPS 2026](https://neurips.cc/)!
-- *2026.05* — Joined **Amazon** as an Applied Scientist Intern (Traffic Engineering).
+- *2026.05* — Joined **Amazon** as an Applied Scientist Intern.
 - *2026.05* — **TESS** (co-first) got an **Oral** at [ICML 2026](https://icml.cc/), top 0.5% of submissions!
 - *2026.05* — "Network Perturbation Aggregation for Graphon Estimation" (co-author) is in at [SLADS](https://slads.scichina.com/).
 - *2026.04* — Honored to receive the **Dean's Dissertation Fellowship** from BU's Graduate School of Arts and Sciences.
@@ -529,7 +529,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 <div class="intern">
   <img class="intern-logo" src="images/amazon_logo.svg" alt="Amazon">
   <div class="intern-body">
-    <div class="intern-head"><b>Applied Scientist Intern</b> · Amazon, Traffic Engineering <span class="intern-date">Summer 2026</span></div>
+    <div class="intern-head"><b>Applied Scientist Intern</b> · Amazon <span class="intern-date">Summer 2026</span></div>
     <ul class="intern-list">
       <li><b>Label-free detection as calibrated forecasting:</b> an ensemble of time-series and tabular foundation models flags prediction-interval breaches as anomalies, with no labeled attacks needed.</li>
       <li><b>Identifier-free attribution:</b> structural request fingerprints, compressed into similarity sketches, cluster traffic at scale even as IPs rotate, exposing coordinated campaigns that stay under rate-based thresholds.</li>
