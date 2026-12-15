@@ -286,6 +286,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 
 <h1 id="-news"><img class="sec-ico" src="/images/icons/news.svg?v=2" alt="">News</h1>
 
+- *2026.12* — My end-to-end catalyst scale-up task was **accepted** to [Science's Last Exam](https://sciences-last-exam.org); none of the three frontier models evaluated solved it.
 - *2026.11* — My task was selected as the [**official worked example**](https://sciences-last-exam.org/submit?view=example) of [Science's Last Exam](https://sciences-last-exam.org), a benchmark of frontier AI agents.
 - *2026.09* — **SCOT** (first author) accepted at [NeurIPS 2026](https://neurips.cc/)!
 - *2026.05* — Joined **Amazon** as an Applied Scientist Intern.
@@ -561,9 +562,9 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
     <div class="sle-row" style="display:flex;gap:14px;align-items:stretch;margin-top:0.3em;">
       <a href="https://sciences-last-exam.org/submit?view=example" style="border-bottom:none;flex:0 0 34%;"><img src="images/sle_worked_example_hd.jpg" alt="SLE worked-example page presenting my POT task" style="width:100%;border:1px solid #EFEBE3;border-radius:8px;"></a>
     <ul class="intern-list" style="margin-top:0;margin-bottom:0;display:flex;flex-direction:column;justify-content:space-between;">
-      <li><b>Accepted · official worked example</b> (<a href="https://sciences-last-exam.org/submit?view=example">view on SLE&nbsp;↗</a>)<b>:</b> <i>optimality certification for entropic partial optimal transport (POT).</i> A feasibility-preserving defect passes all 471 unit tests and is detectable only through convex duality; an independent dual solver matches the reference to 5×10<sup>−9</sup>.</li>
-      <li><b>Accepted:</b> <i>diffusion-time conventions for score-based generative modeling on SO(3) (FrameDiff).</i> A self-consistent but incorrect IGSO(3) parameterization, exposed by Brownian motion.</li>
-      <li><b>Packaging:</b> each task ships as a reproducible, containerized environment with an automated verifier, so every agent is scored on identical inputs.</li>
+      <li><b>Official worked example</b> (<a href="https://sciences-last-exam.org/submit?view=example">view on SLE&nbsp;↗</a>)<b>:</b> <i>optimality certification for entropic partial optimal transport (POT).</i> A feasibility-preserving defect passes all 471 unit tests and is detectable only through convex duality; an independent dual solver matches the reference to 5×10<sup>−9</sup>.</li>
+      <li><b>Accepted</b> (<a href="https://sciences-last-exam.org/tasks?task=framediff-repair-igso3-diffusion-time-convention">view on SLE&nbsp;↗</a>)<b>:</b> <i>diffusion-time conventions for score-based generative modeling on SO(3) (FrameDiff).</i> A self-consistent but incorrect IGSO(3) parameterization, exposed by Brownian motion.</li>
+      <li><b>Accepted:</b> <i>end-to-end catalyst scale-up from a lab reactor.</i> The agent designs its own experiments to separate pore diffusion, sintering and a throughput-driven feed poison; none of the three frontier models evaluated met the scoring criteria.</li>
       <li><b>Evaluation design:</b> independent ground truth, affected checks paired with controls, and graders stress-tested against plausible but incorrect repairs, so that scores reflect scientific reasoning.</li>
     </ul>
     </div>
