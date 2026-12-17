@@ -551,7 +551,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 </div>
 
 
-<h1 id="-ai-benchmarks"><img class="sec-ico" src="/images/icons/benchmarks.svg?v=2" alt="">AI Benchmarks</h1>
+<h1 id="-ai-benchmarks"><img class="sec-ico" src="/images/icons/benchmarks.svg?v=3" alt="">AI Benchmarks</h1>
 
 <div class="intern">
   <img class="intern-logo" src="images/sle_logo.svg" alt="Science's Last Exam">
