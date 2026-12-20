@@ -1461,7 +1461,7 @@ classes: wide
   </div>
 </div>
 
-
+<!-- 
 <div class="album-card">
   <div class="album-head">
     <p class="album-title">🖼️ Mr. Brainwash Art Museum <span style="font-weight:600;color:#6b7280;">(Beverly Hills, CA)</span></p>
@@ -1490,7 +1490,7 @@ classes: wide
     <div class="photo"><img src="/images/gallery/mr_brainwash/mr_brainwash15.jpg" alt="Mr Brainwash 15"></div>
     <div class="photo"><img src="/images/gallery/mr_brainwash/mr_brainwash16.jpg" alt="Mr Brainwash 16"></div>
   </div>
-</div>
+</div> -->
 
 
 
