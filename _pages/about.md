@@ -577,7 +577,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 .oss-leg { font-size:0.72rem; color:#9A9184; margin:0 0 0.5em; display:flex; gap:1em; flex-wrap:wrap; }
 .oss-leg i { width:7px; height:7px; border-radius:50%; display:inline-block; margin-right:0.35em; vertical-align:0.05em; }
 .oss-grid { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:6px; }
-.oss-tile { position:relative; display:flex; flex-direction:column; align-items:center; text-align:center; border:1px solid #EFEBE3; border-bottom:2px solid var(--acc); border-radius:8px; background:#FFFDF9; padding:0.5rem 0.35rem 0.4rem; transition:transform .15s, box-shadow .15s; }
+.oss-tile { position:relative; display:flex; flex-direction:column; align-items:center; text-align:center; border:1px solid #EFEBE3; border-bottom:2px solid var(--acc); border-radius:8px; background:#FFFFFF; padding:0.5rem 0.35rem 0.4rem; transition:transform .15s, box-shadow .15s; }
 .oss-tile:hover { transform:translateY(-1px); box-shadow:0 3px 10px rgba(42,39,36,.08); }
 .oss-logo { width:28px; height:28px; border-radius:7px; object-fit:cover; border:1px solid #EFEBE3; }
 .page__content a.oss-name { font-family:'Newsreader',Georgia,serif; font-weight:600; font-size:0.76rem; line-height:1.15; margin-top:0.3rem; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:#2A2724; border-bottom:none; }
@@ -590,7 +590,7 @@ Beyond theory and modeling, I am drawn to building AI applications that reflect 
 .oss-cb { display:none; }
 .oss-tile.oss-x { display:none; }
 #oss-all:checked ~ .oss-grid .oss-tile.oss-x { display:flex; }
-.oss-toggle { display:block; width:max-content; margin:0.55em auto 0; padding:0.22em 0.9em; font-size:0.72rem; color:#6B6459; border:1px solid #E6E0D5; border-radius:999px; background:#FFFDF9; cursor:pointer; user-select:none; }
+.oss-toggle { display:block; width:max-content; margin:0.55em auto 0; padding:0.22em 0.9em; font-size:0.72rem; color:#6B6459; border:1px solid #E6E0D5; border-radius:999px; background:#FFFFFF; cursor:pointer; user-select:none; }
 .oss-toggle:hover { color:#2A2724; border-color:#CFC6B6; }
 .oss-toggle .l { display:none; }
 #oss-all:checked ~ .oss-toggle .m { display:none; }
